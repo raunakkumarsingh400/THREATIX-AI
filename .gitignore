@@ -1,0 +1,18 @@
+# Secrets (never commit): Gemini key, admin password, MongoDB Atlas connection string
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Trained models in models/*.pkl are NOT ignored, so Streamlit Cloud can load them
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
